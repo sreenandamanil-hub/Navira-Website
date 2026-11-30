@@ -1509,8 +1509,8 @@ const products = [
     category: "belt",
     name: "Heritage Edge Accessories",
     page: "belt1.html",
-    price: "2199",
-    oldPrice: "4499",
+    price: "219",
+    oldPrice: "449",
     discount: "51% OFF",
     rating: "★★★★★",
     description: "Men's Vintage Studded Leather Belt",
@@ -1527,8 +1527,8 @@ const products = [
     category: "belt",
     name: "EverWeave Accessories",
     page: "belt2.html",
-    price: "1699",
-    oldPrice: "3299",
+    price: "169",
+    oldPrice: "329",
     discount: "48% OFF",
     rating: "★★★★★",
     description: "Men's Braided Casual Belt",
@@ -1545,8 +1545,8 @@ const products = [
     category: "belt",
     name: "Frontier Leather Works",
     page: "belt3.html",
-    price: "1899",
-    oldPrice: "3599",
+    price: "189",
+    oldPrice: "359",
     discount: "47% OFF",
     rating: "★★★★★",
     description: "Men's Western Engraved Leather Belt",
@@ -1563,8 +1563,8 @@ const products = [
     category: "belt",
     name: "ForgeTrail Gear",
     page: "belt4.html",
-    price: "2299",
-    oldPrice: "4499",
+    price: "229",
+    oldPrice: "449",
     discount: "49% OFF",
     rating: "★★★★★",
     description: "Men's Tactical Utility Belt",
@@ -1581,8 +1581,8 @@ const products = [
     category: "belt",
     name: "Urban Buckle Studio",
     page: "belt5.html",
-    price: "1499",
-    oldPrice: "2999",
+    price: "149",
+    oldPrice: "299",
     discount: "50% OFF",
     rating: "★★★★★",
     description: "Men's Premium Casual Leather Belt",
@@ -3524,9 +3524,9 @@ const products = [
     description: "Women's Premium Bow Hair Clip Set",
     keywords: "women women's ladies girl female hair clips bow premium elegant stylish accessories",
     images: [
-        "clip (30).jpeg",
-        "clip (29).jpeg",
-        "clip (28).jpeg"
+        "clip (1).jpeg",
+        "clip (2).jpeg",
+        "clip (3).jpeg"
     ]
 },
 
@@ -3542,9 +3542,9 @@ const products = [
     description: "Women's Premium Pearl Rectangle Hair Clip Set",
     keywords: "women women's ladies girl female hair clips pearl rectangle premium elegant stylish accessories",
     images: [
-        "clip (27).jpeg",
-        "clip (26).jpeg",
-        "clip (25).jpeg"
+        "clip (4).jpeg",
+        "clip (5).jpeg",
+        "clip (6).jpeg"
     ]
 },
 
@@ -3560,9 +3560,9 @@ const products = [
     description: "Women's Premium Star Shape Hair Clip Set",
     keywords: "women women's ladies girl female hair clips star shape premium elegant stylish accessories",
     images: [
-        "clip (24).jpeg",
-        "clip (23).jpeg",
-        "clip (22).jpeg"
+        "clip (7).jpeg",
+        "clip (8).jpeg",
+        "clip (9).jpeg"
     ]
 },
 
@@ -3578,9 +3578,9 @@ const products = [
     description: "Women's Premium Triangle Hair Clip Set",
     keywords: "women women's ladies girl female hair clips triangle premium elegant stylish accessories",
     images: [
-        "clip (21).jpeg",
-        "clip (20).jpeg",
-        "clip (19).jpeg"
+        "clip (12).jpeg",
+        "clip (10).jpeg",
+        "clip (11).jpeg"
     ]
 },
 
@@ -3596,9 +3596,9 @@ const products = [
     description: "Women's Premium Pearl Hair Clip Set",
     keywords: "women women's ladies girl female hair clips pearl premium elegant stylish accessories",
     images: [
-        "clip (18).jpeg",
-        "clip (17).jpeg",
-        "clip (16).jpeg"
+        "clip (15).jpeg",
+        "clip (14).jpeg",
+        "clip (13).jpeg"
     ]
 },
 
@@ -3614,9 +3614,9 @@ const products = [
     description: "Women's Premium Elegant Hair Clip Set",
     keywords: "women women's ladies girl female hair clips premium elegant stylish accessories",
     images: [
-        "clip (15).jpeg",
-        "clip (14).jpeg",
-        "clip (13).jpeg"
+        "clip (18).jpeg",
+        "clip (17).jpeg",
+        "clip (16).jpeg"
     ]
 },
 
@@ -3632,9 +3632,9 @@ const products = [
     description: "Women's Premium Floral Hair Clip Set",
     keywords: "women women's ladies girl female hair clips floral flower premium elegant stylish accessories",
     images: [
-        "clip (12).jpeg",
-        "clip (11).jpeg",
-        "clip (10).jpeg"
+        "clip (21).jpeg",
+        "clip (19).jpeg",
+        "clip (20).jpeg"
     ]
 },
 
@@ -3650,9 +3650,9 @@ const products = [
     description: "Women's Premium Pearl Bow Hair Clip Set",
     keywords: "women women's ladies girl female hair clips pearl bow premium elegant stylish accessories",
     images: [
-        "clip (9).jpeg",
-        "clip (8).jpeg",
-        "clip (7).jpeg"
+        "clip (24).jpeg",
+        "clip (23).jpeg",
+        "clip (22).jpeg"
     ]
 },
 
@@ -3668,9 +3668,9 @@ const products = [
     description: "Women's Premium Elegant Hair Clip Set",
     keywords: "women women's ladies girl female hair clips premium elegant stylish accessories",
     images: [
-        "clip (6).jpeg",
-        "clip (5).jpeg",
-        "clip (4).jpeg"
+        "clip (26).jpeg",
+        "clip (27).jpeg",
+        "clip (25).jpeg"
     ]
 },
 
@@ -3686,9 +3686,9 @@ const products = [
     description: "Women's Premium Stylish Hair Clip Set",
     keywords: "women women's ladies girl female hair clips premium stylish elegant accessories",
     images: [
-        "clip (3).jpeg",
-        "clip (2).jpeg",
-        "clip (1).jpeg"
+        "clip (30).jpeg",
+        "clip (29).jpeg",
+        "clip (28).jpeg"
     ]
 },
 {
@@ -5731,7 +5731,7 @@ const products = [
     id: 331,
     category: "per",
     name: "Yuvraj Sugandh Bhavan",
-    page: "per1.html",
+    page: "per9.html",
     price: "1549",
     oldPrice: "2699",
     discount: "43% OFF",
@@ -5749,7 +5749,7 @@ const products = [
     id: 332,
     category: "per",
     name: "Harivansh Sugandh Kendra",
-    page: "per2.html",
+    page: "per8.html",
     price: "1349",
     oldPrice: "2299",
     discount: "41% OFF",
@@ -5767,7 +5767,7 @@ const products = [
     id: 333,
     category: "per",
     name: "Raghav Sugandh Bhavan",
-    page: "per3.html",
+    page: "per7.html",
     price: "1299",
     oldPrice: "2149",
     discount: "40% OFF",
@@ -5785,7 +5785,7 @@ const products = [
     id: 334,
     category: "per",
     name: "Shivansh Sugandh Kendra",
-    page: "per4.html",
+    page: "per6.html",
     price: "1599",
     oldPrice: "2749",
     discount: "42% OFF",
@@ -5821,7 +5821,7 @@ const products = [
     id: 336,
     category: "per",
     name: "Keshav Sugandhalaya",
-    page: "per6.html",
+    page: "per4.html",
     price: "1799",
     oldPrice: "3149",
     discount: "43% OFF",
@@ -5839,7 +5839,7 @@ const products = [
     id: 337,
     category: "per",
     name: "Vasudev Sugandh Kendra",
-    page: "per7.html",
+    page: "per3.html",
     price: "1399",
     oldPrice: "2399",
     discount: "41% OFF",
@@ -5857,7 +5857,7 @@ const products = [
     id: 338,
     category: "per",
     name: "Madhav Sugandh House",
-    page: "per8.html",
+    page: "per2.html",
     price: "1699",
     oldPrice: "2849",
     discount: "40% OFF",
@@ -5875,7 +5875,7 @@ const products = [
     id: 339,
     category: "per",
     name: "Rajvansh Fragrance House",
-    page: "per9.html",
+    page: "per1.html",
     price: "1499",
     oldPrice: "2599",
     discount: "42% OFF",
@@ -7513,8 +7513,8 @@ const products = [
     oldPrice: "1429",
     discount: "30% OFF",
     rating: "★★★★★",
-    description: "Unisex Printed Multi Compartment Travel Backpack",
-    keywords: "unisex backpack bag printed multi compartment travel college casual durable spacious premium stylish everyday",
+    description: "Unisex Printed Multi Compartment Wallet",
+    keywords: "unisex backpack wallet printed multi compartment wallet college casual durable spacious premium stylish everyday",
     images: [
         "ubag (13).jpeg",
         "ubag (14).jpeg",
@@ -7542,7 +7542,7 @@ const products = [
     id: 443,
     category: "bindi",
     name: "Sri Lakshmi Bindi Mandir",
-    page: "bindi2.html",
+    page: "bindi3.html",
     price: "179",
     oldPrice: "259",
     discount: "31% OFF",
@@ -8278,9 +8278,9 @@ rating: "★★★★★",
 description: "Unisex Casual Multi Pocket Everyday Backpack",
 keywords: "unisex bag backpack casual everyday multi pocket travel school college durable stylish lightweight utility",
 images: [
-"ubag (16).jpeg",
-"ubag (17).jpeg",
-"ubag (18).jpeg"
+"ubag (19).jpeg",
+"ubag (20).jpeg",
+"ubag (21).jpeg"
 ]
 },
 
@@ -8296,9 +8296,9 @@ rating: "★★★★★",
 description: "Unisex Compact Travel and Daily Use Backpack",
 keywords: "unisex bag backpack compact travel daily use casual lightweight durable storage school college work",
 images: [
-"ubag (19).jpeg",
-"ubag (21).jpeg",
-"ubag (20).jpeg"
+"ubag (16).jpeg",
+"ubag (17).jpeg",
+"ubag (18).jpeg"
 ]
 },
 
@@ -10922,7 +10922,7 @@ images: [
     id: 585,
     category: "churidar",
     name: "Myra Ethnic Studio",
-    page: "churidar1.html",
+    page: "churidar20.html",
     price: "1749",
     oldPrice: "2999",
     discount: "41% OFF",
@@ -10939,7 +10939,7 @@ images: [
     id: 586,
     category: "churidar",
     name: "Suhana Ethnic Collection",
-    page: "churidar2.html",
+    page: "churidar19.html",
     price: "2249",
     oldPrice: "3999",
     discount: "44% OFF",
@@ -10956,7 +10956,7 @@ images: [
     id: 587,
     category: "churidar",
     name: "Aaliya Women's Boutique",
-    page: "churidar3.html",
+    page: "churidar18.html",
     price: "1899",
     oldPrice: "3299",
     discount: "42% OFF",
@@ -10973,7 +10973,7 @@ images: [
     id: 588,
     category: "churidar",
     name: "Anaya Women's Fashion Hub",
-    page: "churidar4.html",
+    page: "churidar16.html",
     price: "2149",
     oldPrice: "3799",
     discount: "43% OFF",
@@ -10990,7 +10990,7 @@ images: [
     id: 589,
     category: "churidar",
     name: "Hiba Women's Ethnic Wear",
-    page: "churidar5.html",
+    page: "churidar15.html",
     price: "1799",
     oldPrice: "2999",
     discount: "40% OFF",
@@ -11007,7 +11007,7 @@ images: [
     id: 590,
     category: "churidar",
     name: "Aaradhya Women's Collection",
-    page: "churidar6.html",
+    page: "churidar14.html",
     price: "1949",
     oldPrice: "3499",
     discount: "44% OFF",
@@ -11024,7 +11024,7 @@ images: [
     id: 591,
     category: "churidar",
     name: "Ishita Ethnic Studio",
-    page: "churidar7.html",
+    page: "churidar13.html",
     price: "2099",
     oldPrice: "3599",
     discount: "42% OFF",
@@ -11041,7 +11041,7 @@ images: [
     id: 592,
     category: "churidar",
     name: "Ameera Ethnic Collection",
-    page: "churidar8.html",
+    page: "churidar11.html",
     price: "1999",
     oldPrice: "3499",
     discount: "43% OFF",
@@ -11058,7 +11058,7 @@ images: [
     id: 593,
     category: "churidar",
     name: "Nivetha Women's Boutique",
-    page: "churidar9.html",
+    page: "churidar10.html",
     price: "1749",
     oldPrice: "3099",
     discount: "44% OFF",
@@ -11075,7 +11075,7 @@ images: [
     id: 594,
     category: "churidar",
     name: "Aarna Women's Wardrobe",
-    page: "churidar10.html",
+    page: "churidar9.html",
     price: "1849",
     oldPrice: "3199",
     discount: "42% OFF",
@@ -11092,7 +11092,7 @@ images: [
     id: 595,
     category: "churidar",
     name: "Maira Women's Fashion",
-    page: "churidar11.html",
+    page: "churidar8.html",
     price: "1599",
     oldPrice: "2799",
     discount: "43% OFF",
@@ -11109,7 +11109,7 @@ images: [
     id: 596,
     category: "churidar",
     name: "Riya Ethnic Boutique",
-    page: "churidar12.html",
+    page: "churidar7.html",
     price: "1899",
     oldPrice: "3199",
     discount: "41% OFF",
@@ -11126,7 +11126,7 @@ images: [
     id: 597,
     category: "churidar",
     name: "Saanvi Women's Studio",
-    page: "churidar13.html",
+    page: "churidar6.html",
     price: "1699",
     oldPrice: "2999",
     discount: "43% OFF",
@@ -11143,7 +11143,7 @@ images: [
     id: 598,
     category: "churidar",
     name: "Noor Fashion House",
-    page: "churidar14.html",
+    page: "churidar5.html",
     price: "2299",
     oldPrice: "3999",
     discount: "43% OFF",
@@ -11160,7 +11160,7 @@ images: [
     id: 599,
     category: "churidar",
     name: "Aayat Ethnic Wear",
-    page: "churidar15.html",
+    page: "churidar4.html",
     price: "1749",
     oldPrice: "2999",
     discount: "42% OFF",
@@ -11177,7 +11177,7 @@ images: [
     id: 600,
     category: "churidar",
     name: "Meher Women's Collection",
-    page: "churidar16.html",
+    page: "churidar3.html",
     price: "1999",
     oldPrice: "3499",
     discount: "43% OFF",
@@ -11194,7 +11194,7 @@ images: [
     id: 601,
     category: "churidar",
     name: "Ziya Women's Boutique",
-    page: "churidar17.html",
+    page: "churidar2.html",
     price: "1799",
     oldPrice: "3299",
     discount: "45% OFF",
@@ -11211,7 +11211,7 @@ images: [
     id: 602,
     category: "churidar",
     name: "Aarohi Ethnic Studio",
-    page: "churidar18.html",
+    page: "churidar1.html",
     price: "1899",
     oldPrice: "3499",
     discount: "46% OFF",
@@ -11374,6 +11374,40 @@ images: [
         "sari (25).jpeg",
         "sari (26).jpeg",
         "sari (27).jpeg"
+    ]
+},
+{
+    id: 612,
+    category: "churidar",
+    name: "Aarika Women's Boutique",
+    page: "churidar13.html",
+    price: "1899",
+    oldPrice: "3499",
+    discount: "46% OFF",
+    rating: "★★★★★",
+    description: "Women's Elegant Embroidered Anarkali Kurta Set with Churidar and Dupatta",
+    keywords: "women women's churidar anarkali kurta embroidered ethnic traditional dupatta festive party wear elegant full sleeve",
+    images: [
+        "churidar (37).jpeg",
+        "churidar (38).jpeg",
+        "churidar (39).jpeg"
+    ]
+},
+{
+    id: 613,
+    category: "churidar",
+    name: "Zehra Women's Closet",
+    page: "churidar12.html",
+    price: "1899",
+    oldPrice: "3199",
+    discount: "41% OFF",
+    rating: "★★★★★",
+    description: "Women's Printed Kurta Churidar Set with Embroidered Dupatta",
+    keywords: "women women's churidar printed kurta embroidered dupatta floral ethnic traditional flared festive party wear elegant full sleeve",
+    images: [
+        "churidar (34).jpeg",
+        "churidar (35).jpeg",
+        "churidar (36).jpeg"
     ]
 }
 ];
